@@ -1,0 +1,101 @@
+/* header page css */
+
+/* 1024px ~ 1359까지의 css */
+@media screen and (max-width: 1359px) {
+    .site-navi-bar_wrap {
+        padding: 0 76px;
+    }
+
+    .util-nav .private-nav {
+        display: none;
+    }
+
+    .util-nav .util-mypage {
+        display: flex;
+        width: 17px;
+    }
+
+    .site-navi-bar_wrap .util-nav {
+        column-gap: 24px;
+    }
+}
+
+@media screen and (max-width: 1023px) {
+
+
+    header,
+    .site-navi-bar_main .logo,
+    .site-navi-bar_main .main-nav,
+    .site-navi-bar_wrap .util-nav {
+        height: 60px;
+    }
+
+    .site-navi-bar_wrap {
+        padding: 0 20px;
+    }
+
+    .site-navi-bar_main .logo {
+        width: 84px;
+    }
+
+    .site-navi-bar_main .main-nav,
+    .util-nav .util-search {
+        display: none;
+    }
+}
+
+/* section01 page css */
+
+@media screen and (max-width: 1359px) {
+
+    .main-hero .main-hero-slide {
+        top: 50px;
+        margin-left: 225px;
+    }
+
+    .main-hero .text-nodes h3 {
+        font-size: 18px;
+    }
+
+    .main-hero .text-nodes h2 {
+        font-size: 40px;
+    }
+
+    .hero-slide-index {
+        margin-bottom: 80px;
+    }
+
+    .hero-slide-index button {
+        margin: 0 6px;
+    }
+
+    .main-hero .cta-nodes {
+        top: 400px;
+    }
+
+    .main-herob.cta-nodes .cta-nodes_wrap span {
+        font-size: 12px;
+    }
+
+
+}
+
+@media screen and (max-width: 1023px) {
+
+    .section01{
+        top: 60px;
+    }
+
+    .main-hero .main-hero-slide{
+        margin-left: 60px;
+        top: 10px;
+    }
+
+    .main-hero .cta-nodes{
+        top: 250px;
+    }
+
+    .hero-slide-index{
+        margin-bottom: 40px;
+    }
+}
